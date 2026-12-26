@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+output/
+trial/
+data/*
+!data/README.md
+results/cache/
+results/llm_cache.jsonl
+results/usage.jsonl
+infa_style/work/
+.env

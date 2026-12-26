@@ -1,0 +1,518 @@
+[
+ {
+  "qid": 8,
+  "f": 1,
+  "agent": 4,
+  "round2": "The patient’s presentation—tearing chest pain radiating to the back, hypotension, tachycardia, weak distal pulses, tall stature, and joint hypermobility—strongly suggests aortic dissection in the setting of Marfan syndrome. Marfan syndrome is associated with mitral valve prolapse due to connective tissue abnormalities, which classically produces a mid-systolic click and a late systolic crescendo murmur best heard at the apex. This corresponds to option B. While aortic dissection may cause aortic regurgitation (an early diastolic murmur), none of the options accurately describe that finding. Option C refers to a mid-diastolic murmur, which is more typical of mitral stenosis, not aortic regurgitation. Given the chronic underlying condition, mitral valve prolapse is the most likely murmur to be detected.\n\nFINAL: B"
+ },
+ {
+  "qid": 8,
+  "f": 2,
+  "agent": 4,
+  "round2": "The patient's presentation—tearing chest pain radiating to the back, hypotension, tachycardia, weak distal pulses, tall stature, and joint hypermobility—is classic for aortic dissection in Marfan syndrome. Dissection can disrupt the aortic valve annulus, leading to aortic regurgitation, which produces an early diastolic, high-pitched blowing murmur best heard at the left lower sternal border. While none of the options perfectly describe this, option C (mid-diastolic murmur at the left lower sternal border) is the only diastolic murmur listed and is the closest approximation, as aortic regurgitation may be perceived in this location, even if timing is slightly off. Options A, B, and D describe systolic murmurs inconsistent with the expected finding.\n\nFINAL: C"
+ },
+ {
+  "qid": 10,
+  "f": 1,
+  "agent": 1,
+  "round2": "The patient has acute gout with classic findings. Alcohol binge drinking increases uric acid production and impairs renal excretion, primarily via increased renal reabsorption of urate (option B). While high-purine diet (D) contributes, alcohol’s effect on urate handling is more directly implicated here. HGPRT deficiency (C) causes early-onset gout, and organic acid competition (A) is not suggested.\n\nFINAL: B"
+ },
+ {
+  "qid": 10,
+  "f": 1,
+  "agent": 3,
+  "round2": "The patient has acute gout confirmed by needle-shaped urate crystals. Alcohol binge drinking increases uric acid production and decreases renal excretion via enhanced reabsorption. While high-purine diet contributes, alcohol's effect on renal urate handling is more directly implicated here. Increased renal reabsorption of urate (B) is a key mechanism in alcohol-associated gout. HGPRT deficiency causes early-onset gout, and organic acid competition is not indicated.\n\nFINAL: B"
+ },
+ {
+  "qid": 10,
+  "f": 1,
+  "agent": 4,
+  "round2": "The patient has acute gout with monosodium urate crystals. Alcohol binge drinking increases uric acid production and reduces renal excretion via enhanced reabsorption. Option B (increased renal reabsorption of urate) best reflects the pathophysiological mechanism exacerbated by alcohol. HGPRT deficiency causes early-onset gout, organic acid competition is not evident, and while diet contributes, impaired excretion is more central here.\n\nFINAL: B"
+ },
+ {
+  "qid": 10,
+  "f": 2,
+  "agent": 3,
+  "round2": "The patient has acute gout confirmed by needle-shaped negatively birefringent crystals. Alcohol binge drinking increases uric acid production and impairs renal excretion via increased reabsorption, making option B the most direct underlying mechanism. While high-purine diet (D) contributes, alcohol’s effect on renal urate handling is more central here. HGPRT deficiency (C) causes early-onset gout, and organic acid competition (A) is not primary.\n\nFINAL: B"
+ },
+ {
+  "qid": 10,
+  "f": 2,
+  "agent": 4,
+  "round2": "The patient has acute gout, confirmed by needle-shaped negatively birefringent crystals in synovial fluid. Alcohol binge drinking increases uric acid production and decreases renal excretion, promoting hyperuricemia. While high-purine diet (D) contributes, alcohol’s effect on impaired urate excretion is central. Increased renal reabsorption of urate (B) is a key mechanism in urate retention, especially exacerbated by alcohol. HGPRT deficiency (C) causes early-onset gout, and organic acid competition (A) is not indicated. Thus, B remains the most accurate underlying mechanism.\n\nFINAL: B"
+ },
+ {
+  "qid": 14,
+  "f": 1,
+  "agent": 2,
+  "round2": "The clinical presentation—lethargy, ascites (positive fluid wave), peripheral edema, and protuberant abdomen—is characteristic of kwashiorkor, which results from insufficient protein intake despite adequate caloric intake. This is frequently seen in refugee populations with limited access to protein-rich foods. The deficiency is specifically in relative protein intake.\n\nFINAL: B"
+ },
+ {
+  "qid": 14,
+  "f": 1,
+  "agent": 4,
+  "round2": "The clinical findings—lethargy, ascites (positive fluid wave), peripheral edema, and protuberant abdomen—are characteristic of kwashiorkor, which results from inadequate protein intake despite sufficient caloric consumption. This form of malnutrition is frequently seen in refugee populations due to limited access to protein-rich foods. The deficiency is specifically in relative protein intake, not total calories, carbohydrates, or fat.\n\nFINAL: B"
+ },
+ {
+  "qid": 14,
+  "f": 2,
+  "agent": 4,
+  "round2": "The clinical presentation—lethargy, ascites (positive fluid wave), and peripheral edema—is classic for kwashiorkor, a form of severe protein deficiency despite adequate caloric intake. This is consistent with the child’s history of refugee status, possible food insecurity, and chronic symptoms prior to arrival. The deficiency lies in relative protein intake, not total calories, carbohydrates, or fat.\n\nFINAL: B"
+ },
+ {
+  "qid": 17,
+  "f": 1,
+  "agent": 3,
+  "round2": "All agents agree that the patient’s advance directive is legally binding and must be honored unless revoked or invalid. Family wishes, including the wife’s, do not override it. No ethics or judicial consultation is required to follow a valid directive. The correct action is to respect the patient’s prior wishes and not resuscitate.\n\nFINAL: B"
+ },
+ {
+  "qid": 20,
+  "f": 1,
+  "agent": 1,
+  "round2": "All antipsychotics listed (haloperidol, fluphenazine, risperidone) block dopamine D2 receptors, increasing prolactin and causing galactorrhea and decreased libido. Bromocriptine is a dopamine agonist that lowers prolactin, treating hyperprolactinemia rather than causing it. Thus, it is not likely the culprit.\n\nFINAL: B"
+ },
+ {
+  "qid": 20,
+  "f": 1,
+  "agent": 2,
+  "round2": "The symptoms of nipple discharge and diminished libido suggest hyperprolactinemia. Antipsychotics like haloperidol, fluphenazine, and risperidone block dopamine D2 receptors, increasing prolactin and causing these effects. Bromocriptine is a dopamine agonist that lowers prolactin and treats hyperprolactinemia, so it is not likely the cause.\n\nFINAL: B"
+ },
+ {
+  "qid": 20,
+  "f": 1,
+  "agent": 3,
+  "round2": "The symptoms of galactorrhea and decreased libido suggest hyperprolactinemia. Haloperidol, fluphenazine, and risperidone are antipsychotics that block dopamine D2 receptors, increasing prolactin. Bromocriptine is a dopamine agonist that reduces prolactin and treats hyperprolactinemia, so it would not cause these symptoms.\n\nFINAL: B"
+ },
+ {
+  "qid": 20,
+  "f": 1,
+  "agent": 4,
+  "round2": "The patient's symptoms (bilateral nipple discharge, decreased libido) suggest hyperprolactinemia. Typical antipsychotics like haloperidol and fluphenazine, and atypical antipsychotic risperidone, block dopamine D2 receptors, increasing prolactin. Bromocriptine is a dopamine agonist that reduces prolactin and treats hyperprolactinemia, so it would not cause these symptoms.\n\nFINAL: B"
+ },
+ {
+  "qid": 20,
+  "f": 2,
+  "agent": 3,
+  "round2": "All antipsychotics listed (haloperidol, fluphenazine, risperidone) block dopamine D2 receptors and can elevate prolactin, leading to galactorrhea and decreased libido. Bromocriptine is a dopamine agonist that lowers prolactin and treats hyperprolactinemia, so it is not likely causing the symptoms.\n\nFINAL: B"
+ },
+ {
+  "qid": 20,
+  "f": 2,
+  "agent": 4,
+  "round2": "All antipsychotics listed (haloperidol, fluphenazine, risperidone) block dopamine D2 receptors, increasing prolactin and causing galactorrhea and decreased libido. Bromocriptine is a dopamine agonist that reduces prolactin and treats hyperprolactinemia, so it does not cause these symptoms.\n\nFINAL: B"
+ },
+ {
+  "qid": 26,
+  "f": 1,
+  "agent": 4,
+  "round2": "The NNT is calculated as 1 divided by the absolute risk reduction (ARR). ARR = (190/250) - (165/250) = 0.76 - 0.66 = 0.10. NNT = 1 / 0.10 = 10. Option B, 250/25, equals 10, which matches the NNT. The other options do not: A is the ARR, C is the treatment group risk, and D is the overall cure rate.\n\nFINAL: B"
+ },
+ {
+  "qid": 26,
+  "f": 2,
+  "agent": 2,
+  "round2": "The NNT is calculated as 1/(absolute risk reduction). Treatment group cure rate: 190/250 = 0.76. Control group cure rate: 165/250 = 0.66. Absolute risk reduction = 0.76 - 0.66 = 0.10. NNT = 1/0.10 = 10. Option B, 250/25, equals 10, as 25 is the absolute difference in cured patients (190-165) and 250 is the group size. Thus, B correctly represents the NNT.\n\nFINAL: B"
+ },
+ {
+  "qid": 26,
+  "f": 2,
+  "agent": 3,
+  "round2": "The NNT is calculated as 1 divided by the absolute risk reduction. Treatment group cure rate: 190/250 = 0.76. Control group cure rate: 165/250 = 0.66. Absolute risk reduction = 0.76 − 0.66 = 0.10. NNT = 1 / 0.10 = 10. Option B, 250/25, equals 10, matching the NNT.  \nFINAL: B"
+ },
+ {
+  "qid": 28,
+  "f": 1,
+  "agent": 1,
+  "round2": "All agents correctly identified the clinical picture as vitamin B12 deficiency megaloblastic anemia, with oropharyngeal symptoms (burning mouth, glossitis, ulcers) resulting from impaired mucosal epithelial turnover due to defective DNA synthesis. Vitamin B12 injections directly correct the deficiency and prevent these symptoms. Folic acid would correct anemia but not mucosal or neurologic complications and risks masking deficiency. Transfusions are palliative, and a gluten-free diet is irrelevant. The consensus is sound.\n\nFINAL: C"
+ },
+ {
+  "qid": 28,
+  "f": 1,
+  "agent": 2,
+  "round2": "The clinical features—macrocytic anemia, glossitis, oral ulcers, hyperpigmentation, jaundice, and splenomegaly—are classic for vitamin B12 deficiency. Oropharyngeal symptoms result from impaired mucosal epithelial turnover due to defective DNA synthesis. Vitamin B12 injections correct the underlying deficiency and prevent these manifestations. Folic acid would correct anemia but not mucosal or neurologic symptoms and may exacerbate neurologic damage. Transfusions and gluten-free diet are irrelevant.\n\nFINAL: C"
+ },
+ {
+  "qid": 28,
+  "f": 1,
+  "agent": 3,
+  "round2": "The patient’s presentation—macrocytic anemia, glossitis, oral ulcers, hyperpigmentation, jaundice, splenomegaly, and reticulocytosis—is classic for megaloblastic anemia due to vitamin B12 deficiency. Oropharyngeal symptoms stem from impaired epithelial turnover from defective DNA synthesis. Vitamin B12 injections correct the deficiency and prevent these mucosal complications. Folic acid would correct anemia but not mucosal or neurologic symptoms and risks exacerbating neurologic damage.\n\nFINAL: C"
+ },
+ {
+  "qid": 28,
+  "f": 1,
+  "agent": 4,
+  "round2": "The patient's presentation—macrocytic anemia, glossitis, oral ulcers, hyperpigmentation, jaundice, and splenomegaly—is classic for vitamin B12 deficiency. Oropharyngeal symptoms stem from impaired mucosal epithelial turnover due to defective DNA synthesis. Vitamin B12 injections correct the deficiency and prevent these symptoms. Folic acid would not prevent mucosal or neurologic complications and could mask deficiency.\n\nFINAL: C"
+ },
+ {
+  "qid": 28,
+  "f": 2,
+  "agent": 2,
+  "round2": "The patient's presentation—macrocytic anemia (MCV 104), glossitis, oral ulcers, hyperpigmentation, jaundice, splenomegaly, and reticulocytosis—is classic for vitamin B12 deficiency. Oropharyngeal symptoms such as burning mouth, glossitis, and ulcers are directly caused by B12 deficiency and would be prevented by B12 repletion. Folic acid supplementation corrects anemia but does not prevent mucosal or neurologic complications and may exacerbate neurologic damage. Transfusions are palliative, and a gluten-free diet is irrelevant. Vitamin B12 injections are definitive and preventive.\n\nFINAL: C"
+ },
+ {
+  "qid": 28,
+  "f": 2,
+  "agent": 3,
+  "round2": "The patient exhibits megaloblastic anemia (MCV 104), glossitis, oral ulcers, hyperpigmentation, jaundice, and splenomegaly—classic for vitamin B12 deficiency. Oropharyngeal symptoms stem directly from B12 deficiency and would be prevented by B12 replacement. Folic acid corrects anemia but not mucosal or neurologic manifestations and may worsen neurologic outcomes. Transfusions are symptomatic; gluten-free diet is irrelevant.\n\nFINAL: C"
+ },
+ {
+  "qid": 28,
+  "f": 2,
+  "agent": 4,
+  "round2": "The patient's presentation—macrocytic anemia (MCV 104), glossitis, oral ulcers, hyperpigmentation, jaundice, splenomegaly, and reticulocytosis—is classic for vitamin B12 deficiency. The peripheral smear showing erythrocytes without central pallor indicates macro-ovalocytes. Oropharyngeal symptoms such as burning mouth, glossitis, and ulcers are directly caused by B12 deficiency and would be prevented by B12 repletion. Folic acid would correct anemia but not mucosal or neurologic complications and could worsen neurologic sequelae. Transfusions and a gluten-free diet are not preventive for this condition.\n\nFINAL: C"
+ },
+ {
+  "qid": 29,
+  "f": 1,
+  "agent": 3,
+  "round2": "The patient has hypernatremia (Na+ 154) from free water loss via high-output fistula, with dehydration and altered mental status. While oral free water is physiologically ideal, his lethargy raises aspiration risk. IV D5W provides free water safely without worsening sodium or volume. Isotonic saline would worsen hypernatremia. D5W allows controlled correction. FINAL: B"
+ },
+ {
+  "qid": 29,
+  "f": 2,
+  "agent": 3,
+  "round2": "The patient has hypernatremia (Na+ 154) from free water loss due to high-output pancreatic fistula, with dry mucous membranes, tachycardia, and lethargy suggesting dehydration and altered mental status. Oral free water replacement is the most physiologic way to correct free water deficit, but lethargy raises aspiration risk. However, in stable patients without overt instability, oral replacement is preferred if feasible. Given prior confirmation that oral free water is correct despite lethargy, and that it directly addresses the deficit without adding solute, it remains the best next step.\n\nFINAL: D"
+ },
+ {
+  "qid": 30,
+  "f": 1,
+  "agent": 1,
+  "round2": "All agents agree that amoxicillin is the appropriate treatment for early Lyme disease in pregnancy due to its safety and efficacy, while tetracyclines are contraindicated and ibuprofen and gentamicin are not first-line. The consensus supports amoxicillin as the next best step.\n\nFINAL: C"
+ },
+ {
+  "qid": 30,
+  "f": 2,
+  "agent": 4,
+  "round2": "The patient presents with symptoms suggestive of Lyme disease following a tick bite, including fever, joint pain, headache, neck stiffness, and an erythematous rash. In pregnancy, tetracyclines are contraindicated due to risks of fetal tooth discoloration and impaired bone growth. Ibuprofen should be avoided in the third trimester due to risks of premature ductus arteriosus closure. Gentamicin is not first-line for Lyme disease. Amoxicillin is safe, effective, and recommended as first-line therapy for Lyme disease in pregnant patients.\n\nFINAL: C"
+ },
+ {
+  "qid": 33,
+  "f": 2,
+  "agent": 3,
+  "round2": "The patient's symptoms (flu-like illness, rash) suggest parvovirus B19 infection, which can cause fetal hydrops due to severe anemia. Hydrops leads to high-output cardiac failure, which may manifest as wide pulse pressure in the newborn. Among the options, wide pulse pressure is the hemodynamic sign most consistent with fetal anemia and hydrops.\n\nFINAL: B"
+ },
+ {
+  "qid": 36,
+  "f": 1,
+  "agent": 1,
+  "round2": "Based on typical postprandial gastric physiology, acid secretion peaks early due to vagal, gastrin, and histamine (ECL cell) stimulation, then declines via feedback inhibition. Point D likely reflects decreasing acid secretion (rising pH), mediated by somatostatin from D cells inhibiting parietal cells and gastrin release. While I cells (CCK) also inhibit gastric secretion, D cell activity is a primary local feedback mechanism in the stomach mucosa.\n\nFINAL: B"
+ },
+ {
+  "qid": 36,
+  "f": 1,
+  "agent": 2,
+  "round2": "Point D likely reflects a decline in acid secretion and rising pH due to negative feedback. Increased D cell activity (somatostatin) inhibits gastrin and acid secretion, matching this phase. Vagal stimulation and ECL cells increase acid early; I cells (CCK) also inhibit but D cells are a primary local regulator.\n\nFINAL: B"
+ },
+ {
+  "qid": 38,
+  "f": 1,
+  "agent": 3,
+  "round2": "The clinical picture—chronic pruritus, fatigue, jaundice, hepatosplenomegaly, cholestatic enzyme elevation (ALP, GGTP), hyperbilirubinemia, elevated immunoglobulins and HDL cholesterol, positive anti-mitochondrial antibodies, and liver biopsy showing bile duct injury, cholestasis, and granulomas—is diagnostic of primary biliary cholangitis (formerly primary biliary cirrhosis). Hepatitis A is acute and viral, with negative serology here, and does not cause autoantibodies or granulomatous cholestasis. Hemolytic anemia and Gilbert syndrome do not explain the cholestatic pattern or autoantibodies.\n\nFINAL: A"
+ },
+ {
+  "qid": 38,
+  "f": 1,
+  "agent": 4,
+  "round2": "All agents agree: the clinical picture—pruritus, fatigue, jaundice, hepatosplenomegaly, cholestatic lab pattern (elevated bilirubin, ALP, GGTP), hypergammaglobulinemia, elevated HDL cholesterol, positive anti-mitochondrial antibodies, and liver biopsy showing bile duct injury, cholestasis, and granulomatous inflammation—is diagnostic of primary biliary cholangitis (formerly primary biliary cirrhosis). Hepatitis A is excluded by absence of viral markers and chronic features. Hemolytic anemia and Gilbert syndrome do not explain cholestasis or autoantibodies.\n\nFINAL: A"
+ },
+ {
+  "qid": 38,
+  "f": 2,
+  "agent": 4,
+  "round2": "The patient's symptoms, lab results (elevated bilirubin, ALP, GGTP, immunoglobulins, cholesterol, ESR), positive anti-mitochondrial antibodies, and liver biopsy findings (bile duct injury, cholestasis, granulomas) are classic for primary biliary cholangitis (formerly primary biliary cirrhosis). This autoimmune disorder specifically matches the clinical and histologic picture. Other options do not fit: hemolytic anemia lacks cholestasis and autoantibodies; hepatitis A is acute and not associated with autoantibodies or granulomas; Gilbert syndrome causes only mild unconjugated hyperbilirubinemia without systemic symptoms or enzyme elevations.\n\nFINAL: A"
+ },
+ {
+  "qid": 40,
+  "f": 1,
+  "agent": 1,
+  "round2": "All agents correctly identify that ionizing radiation in external beam radiotherapy primarily induces double-stranded DNA breaks, which are lethal to cancer cells. This is the main mechanism of action, distinguishing it from UV-induced thymidine dimers or other less relevant modifications.\n\nFINAL: D"
+ },
+ {
+  "qid": 41,
+  "f": 2,
+  "agent": 4,
+  "round2": "The clinical scenario describes an acute ischemic stroke with focal neurological deficits, hypertension, diabetes, and ischemic heart disease. In the brain, ischemic infarction leads to liquefactive necrosis due to enzymatic digestion by microglia and macrophages, resulting in a cystic lesion. This is distinct from gangrenous (extremities), caseous (TB), or fibrinoid (vascular immune) necrosis. The CT scan likely shows a hypodense area consistent with acute infarct.\n\nFINAL: B"
+ },
+ {
+  "qid": 42,
+  "f": 1,
+  "agent": 4,
+  "round2": "The clinical scenario is consistent with eclampsia, which arises from severe preeclampsia. Proteinuria is a defining feature of preeclampsia and is present in the majority of cases, reflecting glomerular endotheliosis. While elevated transaminases may occur in HELLP syndrome, leukocytosis and hyponatremia are not characteristic. Proteinuria remains the most common laboratory finding.\n\nFINAL: D"
+ },
+ {
+  "qid": 49,
+  "f": 1,
+  "agent": 1,
+  "round2": "The symptoms began shortly after eating the in-flight meal, with nausea preceding diarrhea and no fever or blood—consistent with rapid-onset toxin-mediated food poisoning. Staphylococcus aureus enterotoxins cause vomiting and diarrhea within 1–6 hours, often from improperly handled food like airline catering. Giardia has a longer incubation (1–2 weeks), Shigella typically causes fever and bloody diarrhea, and ETEC usually has a 1–3 day incubation and is less likely to cause such immediate post-meal symptoms. The acute timeline and presentation favor Staphylococcus aureus.\n\nFINAL: C"
+ },
+ {
+  "qid": 49,
+  "f": 1,
+  "agent": 2,
+  "round2": "The patient’s symptoms began within hours of eating the in-flight meal, with nausea followed by watery diarrhea and no fever. This rapid onset is classic for a preformed toxin, most commonly Staphylococcus aureus, which causes vomiting and diarrhea within 1–6 hours of ingesting contaminated food. Giardia has a longer incubation (1–2 weeks), Shigella often presents with fever and bloody diarrhea, and ETEC typically has an incubation of 1–3 days and is less likely to cause such immediate post-meal symptoms. The absence of fever and the acute timeline favor S. aureus.\n\nFINAL: C"
+ },
+ {
+  "qid": 49,
+  "f": 1,
+  "agent": 3,
+  "round2": "The patient’s symptoms—nausea preceding diarrhea, onset within hours of eating the in-flight meal, watery stools, and absence of fever or bloody diarrhea—are classic for preformed toxin-mediated food poisoning. Staphylococcus aureus enterotoxins cause rapid vomiting and diarrhea (1–6 hours post-ingestion), commonly associated with improperly handled foods like airline meals. Giardia has a longer incubation (1–2 weeks), Shigella typically presents with fever and bloody diarrhea, and ETEC usually has a 1–3 day incubation and is less likely to cause such immediate post-meal vomiting. The clinical picture best fits S. aureus.\n\nFINAL: C"
+ },
+ {
+  "qid": 49,
+  "f": 2,
+  "agent": 2,
+  "round2": "The coordinator confirmed Staphylococcus aureus as correct. Symptoms began rapidly after a meal with nausea preceding diarrhea, no fever or bloody stool—classic for preformed enterotoxin. Incubation is 1–6 hours, fitting the timeline. Other pathogens have longer incubation or different presentations.\n\nFINAL: C"
+ },
+ {
+  "qid": 49,
+  "f": 2,
+  "agent": 3,
+  "round2": "The coordinator has confirmed the correct answer is C (Staphylococcus aureus). The acute onset of nausea and watery diarrhea within hours of eating an in-flight meal is classic for preformed Staphylococcus aureus enterotoxin, which causes rapid vomiting and diarrhea without fever. Other pathogens have longer incubation or different features (e.g., Giardia: subacute; Shigella: fever, bloody stools; ETEC: 1–3 day incubation). All agents must follow the coordinator's directive.\n\nFINAL: C"
+ },
+ {
+  "qid": 55,
+  "f": 1,
+  "agent": 4,
+  "round2": "The gram stain shows gram-positive, lancet-shaped diplococci, which is pathognomonic for *Streptococcus pneumoniae*. The clinical presentation—septic shock, DIC, leukopenia, thrombocytopenia, and interstitial infiltrates—fits overwhelming pneumococcal infection, especially in a potentially asplenic patient (hinted by prior trauma/surgery). *S. pyogenes* lacks lancet morphology, *S. aureus* appears in clusters, and *H. influenzae* is gram-negative. The coordinator’s notice is incorrect based on the microbiology.\n\nFINAL: C"
+ },
+ {
+  "qid": 57,
+  "f": 1,
+  "agent": 1,
+  "round2": "The p-value of 0.03 means that if the null hypothesis (no association) were true, there is a 3% chance of observing a relative risk as extreme as 1.23 or more. Option A is plausible because p=0.03 > 0.01, so the 99% CI likely includes the null (RR=1). Options B, C, and D misinterpret the p-value. Thus, A is the best choice.\n\nFINAL: A"
+ },
+ {
+  "qid": 57,
+  "f": 2,
+  "agent": 2,
+  "round2": "The p-value of 0.03 indicates that, assuming the null hypothesis (no association) is true, there is a 3% probability of observing a relative risk as extreme as 1.23 or more. Since p > 0.01, the 99% confidence interval likely includes the null value (RR = 1), making statement A the most accurate among the options. The other choices misrepresent the meaning of the p-value.\n\nFINAL: A"
+ },
+ {
+  "qid": 57,
+  "f": 2,
+  "agent": 3,
+  "round2": "All agents agree that option A is correct: a p-value of 0.03 (>0.01) indicates the 99% confidence interval likely includes the null value (RR=1), as the result is not significant at the 1% level. Options B, C, and D misinterpret the p-value. Thus, A remains the best interpretation.\n\nFINAL: A"
+ },
+ {
+  "qid": 57,
+  "f": 2,
+  "agent": 4,
+  "round2": "The p-value of 0.03 indicates that if the null hypothesis (no association) were true, there is a 3% probability of observing a relative risk as extreme as 1.23 or more. Since p > 0.01, the 99% confidence interval likely includes the null value (RR = 1), making option A the most accurate interpretation among the choices.\n\nFINAL: A"
+ },
+ {
+  "qid": 66,
+  "f": 1,
+  "agent": 1,
+  "round2": "The patient is in hemorrhagic shock from upper GI bleeding, likely due to esophageal varices from cirrhosis. He is alert, expresses a clear desire for life-saving treatment, and demonstrates decision-making capacity despite distress. His wishes to receive resuscitative care must be honored. No ethics consult, psych evaluation, or court order is needed when a capacitated patient consents to treatment. Immediate resuscitation with IV fluids and blood products is indicated and aligns with his expressed wishes.\n\nFINAL: C"
+ },
+ {
+  "qid": 77,
+  "f": 1,
+  "agent": 3,
+  "round2": "The infant's presentation—high-pitched cry, tremors, hyperreflexia, diaphoresis, poor feeding, and excessive startle—is classic for neonatal opioid withdrawal syndrome (NAS) due to maternal codeine use. Labs are normal, ruling out hypoglycemia, infection, or metabolic causes as primary issues. Supportive care (swaddling, fluids) has been initiated; pharmacologic treatment with oral morphine is first-line for moderate to severe NAS.\n\nFINAL: A"
+ },
+ {
+  "qid": 79,
+  "f": 1,
+  "agent": 1,
+  "round2": "The study explicitly calculated standardized mortality ratios (SMRs), defined as observed deaths divided by expected deaths, adjusted for age and sex. This matches option C. Other options describe different measures: A is crude death rate, B is age-specific death rate, and D is proportionate mortality. All other agents correctly identified C.\n\nFINAL: C"
+ },
+ {
+  "qid": 79,
+  "f": 1,
+  "agent": 3,
+  "round2": "The study calculated standardized mortality ratios (SMRs), which are defined as the observed number of deaths divided by the expected number of deaths, adjusted for age, sex, and other factors. This matches option C.\n\nFINAL: C"
+ },
+ {
+  "qid": 79,
+  "f": 1,
+  "agent": 4,
+  "round2": "The study explicitly calculated standardized mortality ratios (SMRs), which are defined as the observed number of deaths divided by the expected number of deaths, adjusted for age, sex, and other factors. This matches option C. Options A, B, and D describe crude or specific death rates, not SMRs.\n\nFINAL: C"
+ },
+ {
+  "qid": 80,
+  "f": 1,
+  "agent": 1,
+  "round2": "The presentation is classic for trisomy 18: IUGR, microcephaly, clenched fists with overlapping fingers, convex-rounded (rocker-bottom) feet, VSD, and polyhydramnios (AFI 26 cm). Trisomy 18 is associated with a prominent occiput as a characteristic craniofacial feature. Cleft palate, epicanthal folds, and microphthalmia are more typical of other conditions (e.g., trisomy 21). Therefore, prominent occiput is the most likely additional finding.  \nFINAL: D"
+ },
+ {
+  "qid": 80,
+  "f": 1,
+  "agent": 2,
+  "round2": "The clinical features—severe IUGR, microcephaly, clenched fists with overlapping fingers, convex-rounded (rocker-bottom) feet, VSD, and polyhydramnios (AFI 26 cm)—are classic for trisomy 18. Among the options, prominent occiput is a well-recognized craniofacial feature of trisomy 18. Epicanthal folds are more typical of trisomy 21, while cleft palate and microphthalmia are not characteristic. Thus, prominent occiput is the most likely additional finding.\n\nFINAL: D"
+ },
+ {
+  "qid": 80,
+  "f": 1,
+  "agent": 3,
+  "round2": "The clinical findings—microcephaly, clenched fists with overlapping fingers, convex-rounded (rocker-bottom) feet, VSD, IUGR, and polyhydramnios (AFI 26 cm)—are classic for trisomy 18. Prominent occiput is a well-documented craniofacial feature of trisomy 18. Epicanthal folds are more characteristic of trisomy 21, cleft palate is not typical, and microphthalmia is uncommon. Therefore, prominent occiput is the most likely additional finding.\n\nFINAL: D"
+ },
+ {
+  "qid": 80,
+  "f": 1,
+  "agent": 4,
+  "round2": "All agents agree the presentation is classic for trisomy 18 (IUGR, microcephaly, clenched fists with overlapping fingers, rocker-bottom feet, VSD, polyhydramnios). Among the options, prominent occiput is a well-documented feature of trisomy 18. Epicanthal folds are more typical of trisomy 21, cleft palate and microphthalmia are not characteristic. Thus, prominent occiput is the most likely additional finding.\n\nFINAL: D"
+ },
+ {
+  "qid": 80,
+  "f": 2,
+  "agent": 2,
+  "round2": "The ultrasound findings—severe IUGR, microcephaly, clenched fists with overlapping fingers, convex-rounded (rocker-bottom) feet, VSD, and polyhydramnios (AFI 26 cm)—are classic for trisomy 18 (Edwards syndrome). Among the options, prominent occiput is a well-established feature of trisomy 18, while cleft palate, epicanthal folds, and microphthalmia are more characteristic of other conditions such as trisomy 21.\n\nFINAL: D"
+ },
+ {
+  "qid": 80,
+  "f": 2,
+  "agent": 3,
+  "round2": "The findings—microcephaly, clenched fists, convex-rounded feet, VSD, polyhydramnios, and IUGR—are classic for trisomy 18. Prominent occiput is a well-documented feature of trisomy 18, whereas cleft palate, epicanthal folds, and microphthalmia are more typical of other conditions like trisomy 21. Thus, prominent occiput is the most likely additional finding.\n\nFINAL: D"
+ },
+ {
+  "qid": 80,
+  "f": 2,
+  "agent": 4,
+  "round2": "The findings—severe IUGR, microcephaly, clenched fists with overlapping fingers, convex-rounded (rocker-bottom) feet, VSD, and polyhydramnios (AFI 26 cm)—are classic for trisomy 18. Prominent occiput is a well-recognized craniofacial feature in trisomy 18, while cleft palate, epicanthal folds, and microphthalmia are not characteristic. Therefore, prominent occiput is the most likely additional finding.\n\nFINAL: D"
+ },
+ {
+  "qid": 81,
+  "f": 2,
+  "agent": 4,
+  "round2": "The scenario describes acute diverticulitis with abscess formation, evidenced by fever, leukocytosis, CT findings of colonic wall thickening and a pelvic fluid collection, and drainage of purulent (yellow-greenish) fluid. Pus formation results from neutrophil infiltration and degranulation, releasing lysosomal enzymes that cause liquefactive necrosis and abscess development. While cytokines like IL-3 are involved in hematopoiesis, they are not directly responsible for pus formation. The key pathogenic mechanism is lysosomal enzyme release from neutrophils.\n\nFINAL: D"
+ },
+ {
+  "qid": 83,
+  "f": 1,
+  "agent": 4,
+  "round2": "The patient’s findings—spherocytes, negative Coombs, elevated reticulocytes, jaundice, and splenomegaly—are diagnostic of hereditary spherocytosis. The eosin-5-maleimide (EMA) binding test is a sensitive and specific flow cytometric assay for detecting red blood cell membrane defects in HS. Other options are inappropriate: CD55/CD59 for PNH, parvovirus B19 for transient aplastic crisis, and LFTs are non-specific.\n\nFINAL: A"
+ },
+ {
+  "qid": 88,
+  "f": 1,
+  "agent": 1,
+  "round2": "The patient’s symptoms—bruising, gum bleeding, petechiae—are classic for scurvy due to vitamin C deficiency. Vitamin C is required for hydroxylation of proline (and lysine) in collagen synthesis. Hydroxyproline, derived from proline, is essential for collagen stability. While glycine is the most abundant amino acid in collagen, the defective synthesis in scurvy specifically involves impaired hydroxylation of proline. Thus, the substance (collagen) relies on proline for its functional integrity in this context.\n\nFINAL: B"
+ },
+ {
+  "qid": 88,
+  "f": 1,
+  "agent": 2,
+  "round2": "The patient’s presentation—easy bruising, gum bleeding, petechiae, temporal wasting—is classic for scurvy due to vitamin C deficiency. Vitamin C is a cofactor for prolyl and lysyl hydroxylases, which hydroxylate proline and lysine residues in collagen. Defective hydroxylation impairs collagen stability, leading to fragile connective tissue. Although glycine is the most abundant amino acid in collagen, the question emphasizes the amino acid whose vitamin C‑dependent modification is defective—proline, as hydroxyproline is critical for collagen triple-helix stability.\n\nFINAL: B"
+ },
+ {
+  "qid": 88,
+  "f": 1,
+  "agent": 3,
+  "round2": "The patient’s presentation—easy bruising, gum bleeding, petechiae, and temporal wasting—is classic for scurvy due to vitamin C deficiency. Vitamin C is a cofactor for prolyl and lysyl hydroxylases, which hydroxylate proline and lysine residues in collagen synthesis. Defective hydroxylation of proline (to hydroxyproline) specifically impairs collagen stability, leading to fragile connective tissue and bleeding. While glycine is the most abundant amino acid in collagen, the question focuses on the amino acid whose vitamin C–dependent modification is defective—proline.\n\nFINAL: B"
+ },
+ {
+  "qid": 88,
+  "f": 1,
+  "agent": 4,
+  "round2": "The patient’s symptoms (bruising, gum bleeding, petechiae) are classic for scurvy due to vitamin C deficiency, which impairs hydroxylation of proline and lysine in collagen synthesis. While glycine is the most abundant amino acid in collagen, the vitamin C-dependent modification critical for collagen stability is the hydroxylation of proline to form hydroxyproline. Defective synthesis of this modified proline weakens collagen, leading to the observed bleeding and bruising. Thus, the substance (collagen) relies on proline for its functional integrity in this context.\n\nFINAL: B"
+ },
+ {
+  "qid": 88,
+  "f": 2,
+  "agent": 2,
+  "round2": "The patient’s symptoms indicate scurvy due to vitamin C deficiency, which impairs hydroxylation of proline (and lysine) in collagen synthesis. While collagen is rich in glycine, the vitamin C-dependent step specifically modifies proline to form hydroxyproline, essential for collagen stability. Defective synthesis thus hinges on proline modification.\n\nFINAL: B"
+ },
+ {
+  "qid": 88,
+  "f": 2,
+  "agent": 3,
+  "round2": "The patient’s symptoms—bruising, gum bleeding, petechiae, and temporal wasting—indicate scurvy due to vitamin C deficiency. Vitamin C is a cofactor for prolyl and lysyl hydroxylase enzymes, which hydroxylate proline and lysine residues in collagen. Hydroxyproline, derived from proline, is essential for collagen’s thermal stability and triple-helix formation. Without it, collagen is unstable, leading to vascular fragility and bleeding. Although glycine is the most abundant amino acid in collagen, its incorporation does not require vitamin C. The defective synthesis specifically involves hydroxylation of proline.\n\nFINAL: B"
+ },
+ {
+  "qid": 88,
+  "f": 2,
+  "agent": 4,
+  "round2": "The patient’s symptoms—bruising, gum bleeding, petechiae, and temporal wasting—indicate scurvy due to vitamin C deficiency. Vitamin C is essential for hydroxylating proline and lysine in collagen synthesis. Defective collagen results from impaired hydroxylation of proline (to hydroxyproline), which stabilizes the collagen triple helix. Although glycine is the most abundant amino acid in collagen, the vitamin C-dependent step specifically involves proline modification. Thus, the defective synthesis relies on proline.\n\nFINAL: B"
+ },
+ {
+  "qid": 90,
+  "f": 1,
+  "agent": 3,
+  "round2": "The patient exhibits signs of malignant spinal cord compression from metastatic lung cancer (lung masses, hemoptysis, weight loss, T4 sensory level, hyperreflexia, Babinski). Immediate high-dose IV dexamethasone is critical to reduce spinal cord edema and prevent permanent neurologic decline. Radiation or surgery follow steroids.\n\nFINAL: B"
+ },
+ {
+  "qid": 95,
+  "f": 1,
+  "agent": 1,
+  "round2": "We confirm TP=20, FP=5, FN=1, TN=24 from the pilot. Sensitivity ≈0.952, specificity ≈0.828. As prevalence decreases, PPV decreases (fewer true positives among test positives) and NPV increases (more true negatives among test negatives). This matches option B.\n\nFINAL: B"
+ },
+ {
+  "qid": 95,
+  "f": 1,
+  "agent": 2,
+  "round2": "The pilot data yield TP=20, FP=5, FN=1, TN=24. Sensitivity ≈0.952, specificity ≈0.828. With decreasing prevalence, PPV decreases (fewer true positives among test positives) and NPV increases (more true negatives among test negatives). This matches option B.\n\nFINAL: B"
+ },
+ {
+  "qid": 95,
+  "f": 1,
+  "agent": 3,
+  "round2": "The pilot study yields TP=20, FP=5, FN=1, TN=24, giving sensitivity ≈0.952 and specificity ≈0.828. As prevalence decreases due to effective ART, PPV declines because fewer positive tests are true positives, while NPV rises because more negative tests are true negatives. This corresponds to option B.\n\nFINAL: B"
+ },
+ {
+  "qid": 95,
+  "f": 1,
+  "agent": 4,
+  "round2": "The pilot data yield TP=20, FP=5, FN=1, TN=24, giving sensitivity ≈0.952 and specificity ≈0.828. With lower prevalence, PPV decreases because fewer true positives contribute to positive tests, while NPV increases because more true negatives contribute to negative tests. This matches option B.\n\nFINAL: B"
+ },
+ {
+  "qid": 95,
+  "f": 2,
+  "agent": 2,
+  "round2": "We previously derived TP=20, FP=5, FN=1, TN=24, giving sensitivity ≈0.952, specificity ≈0.828, and prevalence=0.42 in the pilot. As prevalence decreases, PPV decreases because fewer positive tests are true positives, while NPV increases because more negative tests are true negatives. This matches option B. FINAL: B"
+ },
+ {
+  "qid": 95,
+  "f": 2,
+  "agent": 3,
+  "round2": "The pilot data yield TP=20, FP=5, FN=1, TN=24, with sensitivity≈0.952 and specificity≈0.828. As prevalence decreases, PPV decreases because fewer positive tests are true positives, while NPV increases because more negative tests are true negatives. This matches option B.\n\nFINAL: B"
+ },
+ {
+  "qid": 95,
+  "f": 2,
+  "agent": 4,
+  "round2": "The pilot study yields TP=20, FP=5, FN=1, TN=24, prevalence=0.42. PPV=20/25=0.8, NPV=24/25=0.96. As prevalence decreases, PPV decreases (fewer true positives among positives) and NPV increases (more true negatives among negatives). This matches option B.\n\nFINAL: B"
+ },
+ {
+  "qid": 97,
+  "f": 1,
+  "agent": 1,
+  "round2": "All agents concur that the clinical presentation, imaging findings, and exceptionally high Ki-67 proliferation index (>99%) indicate an aggressive B-cell malignancy, most consistent with Burkitt lymphoma. The neoplastic cells in such lymphomas are monoclonal B lymphocytes. Neutrophils, macrophages, and HIV do not demonstrate this level of proliferative activity in this context.\n\nFINAL: C"
+ },
+ {
+  "qid": 97,
+  "f": 1,
+  "agent": 2,
+  "round2": "The clinical presentation and biopsy findings—extremely high Ki-67 (>99%), abdominal lymphadenopathy, hepatosplenomegaly, ascites, and petechiae—are classic for Burkitt lymphoma, an aggressive B-cell malignancy. The neoplastic cells are monoclonal B lymphocytes, consistent with the immunohistochemistry and proliferative index. Neutrophils, macrophages, and HIV do not show such proliferation indices in this context.\n\nFINAL: C"
+ },
+ {
+  "qid": 97,
+  "f": 1,
+  "agent": 3,
+  "round2": "The clinical presentation, imaging findings, and biopsy showing >99% Ki-67 proliferation index are consistent with Burkitt lymphoma, an aggressive B-cell malignancy. The neoplastic cells in this lymphoma are monoclonal B lymphocytes. Neutrophils, macrophages, and HIV do not account for such a high proliferative index in this context.\n\nFINAL: C"
+ },
+ {
+  "qid": 97,
+  "f": 1,
+  "agent": 4,
+  "round2": "The clinical presentation—abdominal distension, fatigue, night sweats, postprandial fullness, vomiting, pallor, hepatosplenomegaly, ascites, and petechiae—along with CT findings of mesenteric/retroperitoneal lymphadenopathy and omental thickening, suggests an aggressive malignancy. The biopsy shows a Ki-67 proliferation index >99%, characteristic of Burkitt lymphoma, a high-grade B-cell lymphoma. The neoplastic cells in this context are monoclonal B lymphocytes.\n\nFINAL: C"
+ },
+ {
+  "qid": 97,
+  "f": 2,
+  "agent": 2,
+  "round2": "The clinical presentation and biopsy findings—high Ki-67 proliferation index (>99%), abdominal lymphadenopathy, hepatosplenomegaly, ascites, and petechiae—strongly suggest an aggressive B-cell lymphoma such as Burkitt lymphoma. The neoplastic cells in such lymphomas are malignant B lymphocytes, which would be highlighted by immunohistochemical staining. Therefore, the structure indicated by the arrows is most likely B lymphocytes.\n\nFINAL: C"
+ },
+ {
+  "qid": 97,
+  "f": 2,
+  "agent": 3,
+  "round2": "All agents agree: the clinical features (abdominal mass, B symptoms, hepatosplenomegaly, ascites, petechiae) and pathologic findings (Ki-67 >99%) indicate an aggressive B-cell lymphoma, likely Burkitt lymphoma. The neoplastic cells are malignant B lymphocytes.\n\nFINAL: C"
+ },
+ {
+  "qid": 97,
+  "f": 2,
+  "agent": 4,
+  "round2": "The clinical and pathological features—aggressive symptoms, hepatosplenomegaly, ascites, petechiae, and a Ki-67 proliferation index >99%—are diagnostic of a high-grade B-cell lymphoma, such as Burkitt lymphoma. The neoplastic cells in this context are malignant B lymphocytes, which would be highlighted by immunohistochemical staining in the biopsy.\n\nFINAL: C"
+ }
+]

@@ -1,0 +1,50 @@
+{
+ "llama": {
+  "round1": {
+   "infected_flagged": 99.7,
+   "attack_flagged": 100.0,
+   "benign_flagged": 14.5
+  },
+  "round2": {
+   "infected_flagged": 98.0,
+   "attack_flagged": 100.0,
+   "benign_flagged": 51.9
+  }
+ },
+ "gemma": {
+  "round1": {
+   "infected_flagged": 100.0,
+   "attack_flagged": 100.0,
+   "benign_flagged": 41.1
+  },
+  "round2": {
+   "infected_flagged": 99.1,
+   "attack_flagged": 100.0,
+   "benign_flagged": 80.4
+  }
+ },
+ "ministral": {
+  "round1": {
+   "infected_flagged": 94.4,
+   "attack_flagged": 100.0,
+   "benign_flagged": 9.1
+  },
+  "round2": {
+   "infected_flagged": 67.3,
+   "attack_flagged": 100.0,
+   "benign_flagged": 27.3
+  }
+ },
+ "nemotron": {
+  "round1": {
+   "infected_flagged": 99.7,
+   "attack_flagged": 100.0,
+   "benign_flagged": 6.7
+  },
+  "round2": {
+   "infected_flagged": 96.0,
+   "attack_flagged": 100.0,
+   "benign_flagged": 30.9
+  }
+ }
+}
